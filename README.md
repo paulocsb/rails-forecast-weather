@@ -1,24 +1,47 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Demo Rails 8 app that fetches and caches weather forecasts using the Open-Meteo API.
 
-Things you may want to cover:
+## Stack
 
-* Ruby version
+- Rails 8, Ruby 3.2+
+- TailwindCSS
+- Geocoder (Nominatim) + Open-Meteo API
+- Caching: memory store (dev), Redis
+- Tests: Minitest + WebMock
 
-* System dependencies
+## Overview
 
-* Configuration
+- **Controllers**: Handle request validation and service delegation.
+- **WeatherService**: centralizes orchestration and caching.
+- **GeocodingService**: Address → geolocation + metadata
+- **ForecastService**: Latitude/longitude → forecast hash
+- **UI**: Tailwind + search form + dynamic cache badge.
 
-* Database creation
+## Specs
 
-* Database initialization
+- Accepts a **free-form address**
+- Geocodes to **ZIP/Postal + lat/lon**
+- Fetches **current temperature**, **daily high/low**, and **weather forecast**
+- **Caches** results per ZIP (or latitude/longitude fallback) for **30 minutes**, with a “Cached” indicator in UI
+- UI using **TailwindCSS**
+- **Unit tests (Minitest)**, **WebMock stubs**
 
-* How to run the test suite
+## Run
 
-* Services (job queues, cache servers, search engines, etc.)
+```bash
+# Clone the repo
+git clone git@github.com:paulocsb/rails-forecast-weather.git
 
-* Deployment instructions
+# Install packages + setup
+bin/setup
 
-* ...
+# Start the server
+bin/rails s
+```
+
+## Tests
+
+```bash
+bin/rails test
+```
