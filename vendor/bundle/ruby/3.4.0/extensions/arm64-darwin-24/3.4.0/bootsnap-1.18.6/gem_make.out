@@ -1,0 +1,22 @@
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+/Users/paulocsb/.rbenv/versions/3.4.4/bin/ruby extconf.rb
+checking for fdatasync() in unistd.h... yes
+checking for whether -D_GNU_SOURCE is accepted as CPPFLAGS... yes
+checking for whether -O3 is accepted as CFLAGS... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250817-7116-g61yk7 sitelibdir\=./.gem.20250817-7116-g61yk7 clean
+
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250817-7116-g61yk7 sitelibdir\=./.gem.20250817-7116-g61yk7
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.bundle
+
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250817-7116-g61yk7 sitelibdir\=./.gem.20250817-7116-g61yk7 install
+/usr/bin/install -c -m 0755 bootsnap.bundle ./.gem.20250817-7116-g61yk7/bootsnap
+
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.18.6/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250817-7116-g61yk7 sitelibdir\=./.gem.20250817-7116-g61yk7 clean

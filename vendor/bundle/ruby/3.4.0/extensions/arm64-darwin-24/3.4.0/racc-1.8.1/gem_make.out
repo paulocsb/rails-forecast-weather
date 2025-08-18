@@ -1,0 +1,18 @@
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+/Users/paulocsb/.rbenv/versions/3.4.4/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250817-7116-414nix sitelibdir\=./.gem.20250817-7116-414nix clean
+
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250817-7116-414nix sitelibdir\=./.gem.20250817-7116-414nix
+compiling cparse.c
+linking shared-object racc/cparse.bundle
+
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250817-7116-414nix sitelibdir\=./.gem.20250817-7116-414nix install
+/usr/bin/install -c -m 0755 cparse.bundle ./.gem.20250817-7116-414nix/racc
+
+current directory: /Users/paulocsb/Workspace/dev/rails-forecast-weather/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250817-7116-414nix sitelibdir\=./.gem.20250817-7116-414nix clean
