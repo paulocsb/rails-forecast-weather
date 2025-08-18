@@ -60,4 +60,9 @@ group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
   gem "selenium-webdriver"
+  gem "webmock", "~> 3.25"
 end
+
+gem "geocoder", "~> 1.8"
+gem "faraday", "~> 2.13"
+gem "faraday-retry", "~> 2.3"
