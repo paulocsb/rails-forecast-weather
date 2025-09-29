@@ -64,5 +64,5 @@ group :test do
 end
 
 gem "geocoder", "~> 1.8"
-gem "faraday", "~> 2.13"
+gem "faraday", "~> 2.14"
 gem "faraday-retry", "~> 2.3"
